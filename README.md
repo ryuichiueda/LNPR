@@ -51,6 +51,6 @@ completed codes of the lecture note of probabilistic robotics ("詳解確率ロ�
 
 ## Jupyter Notebook setup
 
-See [SETTING_VENV.md](SETTING_VENV.md)
+See [SETTING_VENV.md](SETTING_VENV.md).
 
 
