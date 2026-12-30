@@ -48,3 +48,9 @@ completed codes of the lecture note of probabilistic robotics ("詳解確率ロ�
 
 * [gauss_gamma.ipynb](https://github.com/ryuichiueda/LNPR/blob/master/inference/gauss_gamma.ipynb): Bayes inference with Gauss-gamma distribution
 * [variational_inference.ipynb](https://github.com/ryuichiueda/LNPR/blob/master/inference/variational_inference.ipynb): variational inference
+
+## Jupyter Notebook setup
+
+See [SETTING_VENV.md](SETTING_VENV.md)
+
+
